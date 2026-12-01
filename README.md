@@ -1,15 +1,19 @@
-![Logo de Ubee](ubee.png)
+<img src="ubee.png" alt="Logo original de Ubee" width="70">
 
-# UBEEstation Demo
+# UBEEstation · Demo para Windows
 
 **Una central. Toda tu flota.**
 
-Probá Despacho, Historial y Analytics con una central ficticia. La demo es gratuita y funciona localmente en Windows 10 y 11 x64.
+[**Descargar Demo para Windows**](https://github.com/eliancba/UbeeStation-Downloads/releases/tag/v1.0.0-beta.demo.1) · [Probar Demo Web](https://eliancba.github.io/UbeeStation-Demo/)
 
-1. Descargá y ejecutá `Ubee-Demo.exe`.
-2. Abrí **Ubee Demo** desde el acceso del escritorio y elegí un rol de prueba.
-3. Si querés volver a los ejemplos, entrá como dueño y elegí **Restaurar demo**.
+Probá el despacho, las reservas, Historial y Analytics en una central ficticia. La demo gratuita funciona en Windows 10 y 11 x64.
 
-Windows puede mostrar una advertencia porque el instalador no tiene firma digital. El SHA-256 y los avisos de licencia acompañan cada descarga.
+1. Descargá y ejecutá **Ubee-Demo.exe**.
+2. Abrí **Ubee Demo** desde el escritorio y elegí un rol de prueba.
+3. Para volver a los ejemplos, entrá como dueño y elegí **Restaurar demo**.
 
-[Versiones en GitHub Releases](https://github.com/eliancba/UbeeStation-Downloads/releases) · [Ubee Web](https://ubeestation.pages.dev/)
+El instalador carece de firma digital y Windows puede advertir sobre un editor desconocido. La versión incluye su SHA-256 y los avisos de licencia.
+
+[Página oficial](https://ubeestation.pages.dev/) · [Repositorio de la Demo Web](https://github.com/eliancba/UbeeStation-Demo)
+
+**Autor:** Elian Alexander Pucheta
